@@ -2,6 +2,8 @@
 
 > 指定目标行人的连续跟踪与丢失后跨 Track ID 重捕获。
 
+**本项目是工程实现，不宣称论文创新或 SOTA。** 所有方法（YOLO 检测、BoT-SORT 跟踪、OSNet ReID、多参考记忆）均为已有技术的组合与工程化。
+
 ## 1. 项目解决什么问题
 
 在单摄像头画面中，用户指定一名目标行人后，系统需要：
@@ -64,9 +66,10 @@ pip install torch==2.14.0+cu126 torchvision==0.29.0+cu126 --index-url https://do
 # 3. 安装其余依赖
 pip install -r requirements.txt
 
-# 4. 安装 torchreid（从源码，非 PyPI）
+# 4. 安装 torchreid（从源码，非 PyPI；固定 commit f8cd150）
 git clone https://github.com/KaiyangZhou/deep-person-reid.git third_party/deep-person-reid
 cd third_party/deep-person-reid
+git checkout f8cd150
 pip install -e .
 cd ..\..
 ```
@@ -78,6 +81,8 @@ cd ..\..
 ```powershell
 python scripts/run_tracking.py --source 0 --tracker bot --memory-mode prefix_multi
 ```
+
+> **注意**：摄像头入口（`--source 0`）在本轮整理中**未实测**，仅通过代码审查确认入口存在。实际摄像头兼容性需用户自行验证。
 
 ### 本地视频（手动选点初始化）
 
@@ -182,4 +187,4 @@ person-target-tracking/
 
 ## 历史结果说明
 
-本仓库的 multi（diverse）基线在 MOT17-05 开发集上验证过找回能力，相关记录见原研究目录 `experiments/mot17_v6_16/`。该结果基于开发集，**不构成独立测试结论**，也不代表 diverse 优于 first/recent 等其他策略。发布版修复了 640×480 分辨率硬编码，**不能直接沿用旧版本的性能指标**。
+本仓库的 multi（diverse）基线在 MOT17-05 开发集上验证过找回能力（原研究记录不在本仓库内）。该结果基于开发集，**不构成独立测试结论**，也不代表 diverse 优于 first/recent 等其他策略。发布版修复了 640×480 分辨率硬编码，**不能直接沿用旧版本的性能指标**；非 640×480 分辨率仅验证了裁剪与边界逻辑，尚未完成正式性能评测。
