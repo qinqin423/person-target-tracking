@@ -1,0 +1,53 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+
+# ---- 虚拟环境 ----
+venv/
+env/
+.venv/
+_env*/
+conda/
+
+# ---- 权重与模型（不上传） ----
+weights/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# ---- 数据集与视频（不上传） ----
+datasets/
+videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# ---- 运行输出与日志 ----
+logs/
+runs/
+runs/**
+*.log
+*.csv
+!docs/example_logs/*.csv
+
+# ---- 临时文件 ----
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- 敏感信息 ----
+*.key
+*.pem
+.env
+configs/local_*.yaml

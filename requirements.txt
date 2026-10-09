@@ -1,0 +1,17 @@
+# 指定行人跟踪与重捕获系统 - 运行依赖
+# 基线环境：Python 3.x + CUDA 12.6 + torch 2.14.0+cu126
+#
+# 注意：
+# 1. torch / torchvision 请按 CUDA 版本从 https://pytorch.org/ 安装，
+#    不要直接用 pip 装 CPU 版。本项目要求 CUDA（OSNet 在 cuda:0 运行）。
+# 2. torchreid 不在 PyPI 上以"torchreid"同名发布可用版本，
+#    必须从源码安装 deep-person-reid（见 README）。
+# 3. 版本号来自实测环境；若使用不同版本，需自行验证。
+
+numpy>=1.24
+scipy>=1.10
+opencv-python>=4.8
+pillow>=10.0
+ultralytics==8.4.160
+torch>=2.0
+torchvision>=0.15
