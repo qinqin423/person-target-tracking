@@ -6,11 +6,11 @@
 
 | 文件 | 来源 | 类型 | 许可证 |
 |---|---|---|---|
-| `scripts/run_tracking.py` | 本项目自写（派生自研究脚本 `person_similarity_v75.py`） | 自写 | 待决定（见 LICENSE_DECISION.md） |
-| `src/memory_bank.py` | 本项目自写 | 自写 | 待决定 |
-| `src/retention_strategies.py` | 本项目自写 | 自写 | 待决定 |
-| `src/e1_encoder.py` | 本项目自写（模型调用逻辑为自写；OSNet 模型定义与数据变换来自 torchreid） | 自写 + 第三方导入 | 自写部分待决定；torchreid 为 MIT |
-| `src/reacquire_state_machine.py` | 本项目自写 | 自写 | 待决定 |
+| `scripts/run_tracking.py` | 本项目自写（派生自研究脚本 `person_similarity_v75.py`） | 自写 | 保持无 LICENSE（2026-12-11 决定，见 LICENSE_DECISION.md） |
+| `src/memory_bank.py` | 本项目自写 | 自写 | 保持无 LICENSE |
+| `src/retention_strategies.py` | 本项目自写 | 自写 | 保持无 LICENSE |
+| `src/e1_encoder.py` | 本项目自写（模型调用逻辑为自写；OSNet 模型定义与数据变换来自 torchreid） | 自写 + 第三方导入 | 自写部分保持无 LICENSE；torchreid 为 MIT |
+| `src/reacquire_state_machine.py` | 本项目自写 | 自写 | 保持无 LICENSE |
 | `configs/botsort_reid.yaml` | 派生自 Ultralytics 官方 BoT-SORT 默认配置 | 第三方改写 | AGPL-3.0 |
 | `configs/bytetrack.yaml` | 派生自 Ultralytics 官方 ByteTrack 默认配置 | 第三方改写 | AGPL-3.0 |
 
@@ -53,7 +53,7 @@
 
 ## 自写代码
 
-以下文件为本项目自写代码，许可证**待决定**（见 LICENSE_DECISION.md）：
+以下文件为本项目自写代码，**保持无 LICENSE**（所有者 2026-12-11 决定，见 LICENSE_DECISION.md）：
 
 - `scripts/run_tracking.py`
 - `src/memory_bank.py`

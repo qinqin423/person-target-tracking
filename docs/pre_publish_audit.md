@@ -52,11 +52,11 @@
 
 | 文件 | 来源 | 许可证 |
 |---|---|---|
-| `scripts/run_tracking.py` | 自写（派生自研究脚本） | 待决定 |
-| `src/memory_bank.py` | 自写 | 待决定 |
-| `src/retention_strategies.py` | 自写 | 待决定 |
-| `src/e1_encoder.py` | 自写（导入 torchreid 的 OSNet 模型定义） | 自写部分待决定；torchreid MIT |
-| `src/reacquire_state_machine.py` | 自写 | 待决定 |
+| `scripts/run_tracking.py` | 自写（派生自研究脚本） | 保持无 LICENSE |
+| `src/memory_bank.py` | 自写 | 保持无 LICENSE |
+| `src/retention_strategies.py` | 自写 | 保持无 LICENSE |
+| `src/e1_encoder.py` | 自写（导入 torchreid 的 OSNet 模型定义） | 自写部分保持无 LICENSE；torchreid MIT |
+| `src/reacquire_state_machine.py` | 自写 | 保持无 LICENSE |
 | `configs/botsort_reid.yaml` | 派生自 Ultralytics 官方配置 | AGPL-3.0 |
 | `configs/bytetrack.yaml` | 派生自 Ultralytics 官方配置 | AGPL-3.0 |
 
@@ -64,9 +64,9 @@
 
 ## 5. 许可证状态
 
-- 自写代码：**未授权**，见 `LICENSE_DECISION.md`。
+- 自写代码：**保持无 LICENSE**（所有者 2026-12-11 人工决定，见 `LICENSE_DECISION.md`）。
 - 第三方代码：按各自许可证（Ultralytics AGPL-3.0、torchreid MIT）。
-- 未生成 `LICENSE` 文件。
+- 不生成 `LICENSE` 文件（所有者明确选择）。
 
 ## 6. 分辨率硬编码修复验证
 
@@ -101,4 +101,4 @@
 
 ## 审计结论
 
-技术条件满足公开 GitHub 仓库要求。**待人工决定事项**：自写代码许可证选择（见 `LICENSE_DECISION.md`）。
+技术条件满足公开 GitHub 仓库要求。自写代码许可证已决定：**保持无 LICENSE**（2026-12-11，见 `LICENSE_DECISION.md`）。
